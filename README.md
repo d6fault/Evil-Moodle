@@ -70,10 +70,6 @@ Plugin enumeration only runs when `--wordlist` is supplied. Against a
 protected target, a valid TLS certificate is required by default; pass
 `--insecure` to scan hosts with self-signed or otherwise invalid certificates.
 
-## Security Disclaimer
-
-This tool is strictly intended for authorized security auditing, vulnerability assessment, and educational purposes. Do not run Evil-Moodle against targets without prior written consent. The developer assumes no liability for misuse or damage caused by this program.
-
 ## Roadmap
 
 Track the upcoming features and development milestones for Evil-Moodle. Feel free to open an issue to suggest new capabilities.
